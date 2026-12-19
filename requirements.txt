@@ -1,0 +1,18 @@
+# Core Deep Learning & 3D Sparse Convolution
+torch>=2.0.0
+torchvision>=0.15.0
+# Install spconv matching your CUDA toolkit, e.g.:
+# pip install spconv-cu118  (or spconv-cu120)
+spconv-cu118>=2.3.6
+
+# Scientific Computing & Vision
+numpy>=1.23.0
+scipy>=1.10.0
+Pillow>=9.5.0
+matplotlib>=3.7.0
+tqdm>=4.65.0
+pyyaml>=6.0
+
+# External Occ3D-nuScenes Evaluation (Optional)
+nuscenes-devkit>=1.1.11
+pyquaternion>=0.9.9
