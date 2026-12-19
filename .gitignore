@@ -1,0 +1,33 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Checkpoints, Weights & Training Runs
+runs/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+
+# Large Datasets & Generated 4D Caches
+cache_4d/
+cache_nusc/
+data/
+probes/
+*.npz
+*.npy
+*.pkl
+
+# Logs & Temporary Files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

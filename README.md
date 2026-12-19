@@ -167,7 +167,7 @@ All HaulRig3D-4D models are evaluated on the exact locked anchor slice `pos ∈ 
 <p align="center">
   <img src="assets/fig6_turn_diagnostics.png" width="100%" alt="Temporal Articulated-Turn Diagnostics"/>
   <br/>
-  <em><b>Fig. 6.</b> Per-frame 0.2 m Geo IoU, trailer ghosting FP%, and 4D FutAvg across unseen overcast (<code>HR-R07-06</code>), dawn/dusk (<code>HR-R08-07</code>), and wet-rain (<code>HR-R04-09</code>) articulated turns.</em>
+  <em><b>Fig. 6.</b> Per-frame 0.2 m Geo IoU (with hitch yaw |γ(t)|) and trailer ghosting FP% across unseen overcast (<code>HR-R07-06</code>), dawn/dusk (<code>HR-R08-07</code>), and wet-rain (<code>HR-R04-09</code>) articulated turns.</em>
 </p>
 
 <p align="center">
